@@ -1,5 +1,6 @@
 ---
 title: Palle Duun Rohde
+permalink: /
 description: Associate Professor in Statistical and Complex Trait Genetics at Aalborg University Hospital and Aalborg University, Denmark.
 ---
 
