@@ -52,7 +52,7 @@ With <a href="https://psoerensen.github.io/gact/index.html">gact</a> you create 
 
 <b><i>Please cite</i></b> <br>
 <div style="text-indent: -30px; padding-left: 30px;">
-<p> Sørensen P,  <b><span class="my-name">Rohde PD</span></b> (2025). A versatile data repository for GWAS summary statistics-based downstream genomic analysis of human complex traits. <em>medRxiv</em> <a href="https://doi.org/10.1101/2025.10.01.25337099 ">[link] </a> </p>
+<p> Sorensen P,  <b><span class="my-name">Rohde PD</span></b> (2027). <b>A versatile data repository for GWAS summary statistics-based downstream genomic analysis of human complex traits</b>. <em>Computers In Biology and Medicine</em> (2027), 220, 112080, <a href="https://doi.org/10.1016/j.compbiomed.2026.112080">https://doi.org/10.1016/j.compbiomed.2026.112080 </a> </p>
 </div>
 
 <p><strong>📄 <a href="sites/gact_workflow.pdf" style="font-size: 0.8em;">Workflow Documentation (PDF)</a></strong></p>
@@ -60,6 +60,7 @@ With <a href="https://psoerensen.github.io/gact/index.html">gact</a> you create 
 ## Selected method development publications
 <div style="text-indent: -30px; padding-left: 30px;">
 <!-- <p> author (year). title. <em>journal</em> no, pages <a href="https://">[link]</a> </p> -->
+<p> Sorensen P,  <b><span class="my-name">Rohde PD</span></b> (2027). <b>A versatile data repository for GWAS summary statistics-based downstream genomic analysis of human complex traits</b>. <em>Computers In Biology and Medicine</em> (2027), 220, 112080, <a href="https://doi.org/10.1016/j.compbiomed.2026.112080">https://doi.org/10.1016/j.compbiomed.2026.112080 </a> </p>
 
 <p> Hjelholt AJ, Gholipourshahraki T, Bai Z, Shrestha M, Kjoelby M, Sørensen P, <b><span class="my-name">Rohde PD</span></b> (2025). <b>Leveraging genetic correlations to prioritize drug groups for repurposing in type 2 diabetes</b>. <em>The Pharmacogenomics Journal</em>, 25(33), 1-11. <a href="; https://doi.org/10.1038/s41397-025-00392-z">[link]</a> </p>
 
