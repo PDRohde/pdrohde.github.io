@@ -28,7 +28,7 @@ permalink: /publications/
 <font color="#E97132"> <b>2026</b> </font>
 <div style="text-indent: -36px; padding-left: 36px;">
 <p> Sorensen P,  <b><span class="my-name">Rohde PD</span></b> (2027). <b>A versatile data repository for GWAS summary statistics-based downstream genomic analysis of human complex traits</b>. <em>Computers In Biology and Medicine</em> (2027), 220, 112080, <a href="https://doi.org/10.1016/j.compbiomed.2026.112080">https://doi.org/10.1016/j.compbiomed.2026.112080 </a> </p>
-
+</div>
 
 <!-- 2026 -->
 <font color="#E97132"> <b>2026</b> </font>
