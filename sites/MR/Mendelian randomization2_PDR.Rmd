@@ -9,7 +9,7 @@ author:
   - name: "Sara Clement & Palle Duun Rohde"
     url: https://pdrohde.github.io/
     affiliation: Genomic Medicine, Aalborg University
-    email: palledr@hst.aau.dk
+    email: palledr@dcm.aau.dk
 
 ---
 

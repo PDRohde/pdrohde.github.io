@@ -8,7 +8,7 @@ description: Associate Professor in Statistical and Complex Trait Genetics at Aa
 
 
 <b>Associate Professor in Statistical and Complex Trait Genetics</b> <br>
-<span style="color: #E97132;">E-mail contact: palledr(at)hst.aau.dk</span>
+<span style="color: #E97132;">E-mail contact: p.rohde(at)rn.dk · palledr(at)dcm.aau.dk</span>
 
 
 I am a clinical academic in theoretical genetics at the <a href="https://aalborguh.rn.dk/da/Afsnit-og-ambulatorier/Klinisk-Genetisk-Afdeling">Department of Clinical Genetics, Aalborg University Hospital</a>, and an Associate Professor at the <a href="https://www.klinisk.aau.dk/">Department of Clinical Medicine, Aalborg University</a>, Denmark.
